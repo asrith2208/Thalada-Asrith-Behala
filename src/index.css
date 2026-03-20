@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Libre Baskerville", serif;
+  
+  --color-earth-50: #fdfcfb;
+  --color-earth-100: #f7f3f0;
+  --color-earth-200: #eee7e1;
+  --color-earth-300: #e0d4ca;
+  --color-earth-400: #cbb8a9;
+  --color-earth-500: #b39a88;
+  --color-earth-600: #9c816f;
+  --color-earth-700: #826a5c;
+  --color-earth-800: #6b584d;
+  --color-earth-900: #5a4a41;
+  --color-earth-950: #2f2622;
+
+  --color-agri-50: #f2f9f1;
+  --color-agri-100: #e1f1df;
+  --color-agri-200: #c5e4c1;
+  --color-agri-300: #9dcf96;
+  --color-agri-400: #6eb165;
+  --color-agri-500: #4c9444;
+  --color-agri-600: #3a7933;
+  --color-agri-700: #30602b;
+  --color-agri-800: #294d26;
+  --color-agri-900: #234121;
+  --color-agri-950: #0f230f;
+}
+
+@layer base {
+  body {
+    @apply bg-earth-50 text-earth-950 font-sans;
+  }
+}
+
+.markdown-body {
+  @apply max-w-none text-sm md:text-base;
+}
+
+.markdown-body p {
+  @apply mb-3 leading-relaxed;
+}
+
+.markdown-body ul, .markdown-body ol {
+  @apply mb-3 ml-5 list-disc space-y-1;
+}
+
+.markdown-body h1, .markdown-body h2, .markdown-body h3 {
+  @apply font-serif font-bold mt-4 mb-2 text-agri-800;
+}
+
+.markdown-body strong {
+  @apply font-bold text-agri-900;
+}
+
+.markdown-body em {
+  @apply italic;
+}

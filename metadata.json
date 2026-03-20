@@ -1,0 +1,8 @@
+{
+  "name": "Kisan Mitra AI",
+  "description": "An AI-powered assistant for Indian farmers supporting English, Hindi, and Telugu. Get expert advice on crops, weather, and government schemes.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
